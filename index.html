@@ -233,11 +233,11 @@
           <div class="mb-2">A unified identity and communication layer where humans, AI agents, Telegram bots and IoT devices are equal participants (&quot;Entities&quot;) with cryptographic identities, enabling E2EE interactions between any of them.</div>
           <div><i>ACHIEVEMENTS: </i>
           <ul>
-            <li>- Designed and shipped 4 npm packages (@me2em/core, /crypto, /react, /solana): identity primitives, E2EE channels, React bindings, Solana payments</li>
-            <li>- Implemented the cryptographic stack on peer-reviewed standards only: BIP39, Ed25519 (RFC 8032), X25519 (RFC 7748), HKDF, Argon2id, X3DH, AES-GCM</li>
+            <li>- Designed and shipped 6 npm packages (@me2em/core, /crypto, /react, /x402, /solana, /pact) at release-candidate stage (rc.11): identity &amp; session primitives, E2EE channels, React bindings, x402 v2 payment transport, Solana payment adapter, and Pact &mdash; a horizontal trust primitive for signed agreements between independent identities without merging trust roots</li>
+            <li>- Implemented the cryptographic stack on peer-reviewed standards only: BIP39, Ed25519 (RFC 8032), X25519 (RFC 7748), HKDF, Argon2id, X3DH, AES-GCM &mdash; non-persistent keys derived from a seed phrase, nothing private ever stored on a device</li>
             <li>- Architected a 4-domain ecosystem: me2em.com (protocol core), we2em.com (IdP/SSO), w2em.com (messenger + wallet), t2em.com (agent-friendly E2EE vault with zero-knowledge server and Solana/x402 payments)</li>
           </ul></div>
-          <div class="mb-2"><span style='font-size:20px;'>&#9874; </span>TypeScript, Node.js, React, BIP39, Ed25519, X3DH, AES-GCM, Solana, x402, E2EE, npm</div>
+          <div class="mb-2"><span style='font-size:20px;'>&#9874; </span>TypeScript, Node.js, React, BIP39, Ed25519, X25519, HKDF, X3DH, AES-GCM, Solana, x402, Pact, E2EE, npm</div>
         </div>
       </div>
       <div class="timeline-card timeline-card-success card shadow-sm">
